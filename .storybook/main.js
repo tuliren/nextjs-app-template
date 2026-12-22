@@ -1,9 +1,10 @@
-module.exports = {
+/** @type {import('@storybook/nextjs-vite').StorybookConfig} */
+const config = {
   stories: ['../src/**/*.mdx', '../src/**/*.stories.@(js|jsx|ts|tsx)'],
   addons: [
     '@storybook/addon-links',
     '@chromatic-com/storybook',
-    '@storybook/addon-docs'
+    '@storybook/addon-docs',
   ],
 
   framework: {
@@ -14,10 +15,6 @@ module.exports = {
   core: {
     disableTelemetry: true,
   },
-
-  docs: {},
-
-  typescript: {
-    reactDocgen: 'react-docgen-typescript'
-  }
 };
+
+export default config;
